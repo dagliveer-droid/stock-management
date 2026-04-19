@@ -110,7 +110,7 @@ http://localhost:5173
 Backend URL:
 
 ```text
-http://localhost:5000
+https://stock-management-bus9.onrender.com/
 ```
 
 ## API Endpoints
